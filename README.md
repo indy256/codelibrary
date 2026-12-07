@@ -116,6 +116,12 @@
 + [x] Binomial coefficients [**java**](java/combinatorics/BinomialCoefficients.java)
 + [x] Prufer code [**java**](java/combinatorics/PruferCode.java)
 
+Generate all six permutations of three values with the [Python backtracking example](python/permutations.py).
+
+Run it now, within your browser:
+
+[![Run the Python permutations example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/indy256/codelibrary?entrypoint=python/permutations.py)
+
 #### Linear algebra
 + [x] Gaussian elimination [**c++**](cpp/linearalgebra/gauss.cpp) [**java**](java/linearalgebra/Gauss.java) [**kotlin**](kotlin/Gauss.kt)
 + [x] Determinant calculation [**java**](java/linearalgebra/Determinant.java)
